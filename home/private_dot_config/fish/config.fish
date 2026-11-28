@@ -60,6 +60,9 @@ if status is-interactive
     sys_cleanup_due
     nvm use 24
 
+    # sheets-desk overlay: stream the command line to the Cheat Sheets app
+    # source ~/dev/github/docs/cheat-sheets/app/shell/sheets.fish
+
     # keep last: daily machine-snapshot status (no-op on machines without the log)
     functions -q snapshot_status; and snapshot_status
 end
